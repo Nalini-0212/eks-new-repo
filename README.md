@@ -7,23 +7,23 @@ This project demonstrates real-world DevOps practices including Infrastructure a
 https://github.com/Nalini-0212/eks-new-repo
 
 ## 🌟 Project Highlights
-End-to-End Production AWS EKS Platform
-Infrastructure as Code using Terraform
-React + Node.js + PostgreSQL Three-Tier Application
-Docker & Amazon ECR Integration
-Cilium eBPF Networking
-Hubble Network Observability
-AWS Application Load Balancer
-Kubernetes Network Policies
-Horizontal Pod Autoscaler (HPA)
-Vertical Pod Autoscaler (VPA)
-KEDA Event-Driven Autoscaling
-Cluster Autoscaler
-Pod Anti-Affinity
-Pod Disruption Budgets
-Stateful PostgreSQL Workloads
-Persistent Storage using EBS CSI Driver
-Production Troubleshooting Scenarios
+# End-to-End Production AWS EKS Platform
+# Infrastructure as Code using Terraform
+# React + Node.js + PostgreSQL Three-Tier Application
+# Docker & Amazon ECR Integration
+# Cilium eBPF Networking
+# Hubble Network Observability
+# AWS Application Load Balancer
+# Kubernetes Network Policies
+# Horizontal Pod Autoscaler (HPA)
+# Vertical Pod Autoscaler (VPA)
+# KEDA Event-Driven Autoscaling
+# Cluster Autoscaler
+# Pod Anti-Affinity
+# Pod Disruption Budgets
+# Stateful PostgreSQL Workloads
+# Persistent Storage using EBS CSI Driver
+# Production Troubleshooting Scenarios
 
 ## 📋 Project Overview
 The application consists of:
