@@ -1,12 +1,12 @@
-🚀 Production-Grade Three-Tier Application on AWS EKS
+## 🚀 Production-Grade Three-Tier Application on AWS EKS
 
 A production-grade cloud-native application deployed on Amazon EKS using Terraform, Docker, Kubernetes, Cilium, Hubble, PostgreSQL, AWS Load Balancer Controller, HPA, VPA, KEDA, and Cluster Autoscaler.
 This project demonstrates real-world DevOps practices including Infrastructure as Code (IaC), containerization, Kubernetes orchestration, networking, security, observability, storage management, high availability, and autoscaling.
 
-🔗 Repository
+## 🔗 Repository
 https://github.com/Nalini-0212/eks-new-repo
 
-🌟 Project Highlights
+## 🌟 Project Highlights
 End-to-End Production AWS EKS Platform
 Infrastructure as Code using Terraform
 React + Node.js + PostgreSQL Three-Tier Application
@@ -25,7 +25,7 @@ Stateful PostgreSQL Workloads
 Persistent Storage using EBS CSI Driver
 Production Troubleshooting Scenarios
 
-📋 Project Overview
+## 📋 Project Overview
 The application consists of:
 
 Frontend (React + Nginx)
@@ -34,7 +34,7 @@ PostgreSQL Database
 Background Worker Service
 The entire infrastructure and application stack is deployed on AWS using industry-standard DevOps tools and best practices.
 
-🏗️ Architecture
+## 🏗️ Architecture
                      Internet Users
                             │
                             ▼
@@ -52,7 +52,7 @@ The entire infrastructure and application stack is deployed on AWS using industr
             │
             ▼
        AWS EBS Storage
-🛠 Technology Stack
+## 🛠 Technology Stack
 Cloud
 AWS
 Infrastructure as Code
@@ -90,7 +90,7 @@ Cluster Autoscaler
 Monitoring & Observability
 Hubble
 Metrics Server
-☁️ Infrastructure Provisioned Using Terraform
+# ☁️ Infrastructure Provisioned Using Terraform
 The following resources are created using Terraform:
 
 Networking
@@ -110,7 +110,7 @@ Amazon ECR Repositories
 Terraform Backend
 S3 Bucket
 DynamoDB Table
-📦 Application Components
+# 📦 Application Components
 Frontend
 Technology:
 
@@ -153,7 +153,7 @@ StatefulSet Deployment
 Persistent Storage
 EBS Volumes
 Kubernetes Secrets
-🚢 Containerization
+# 🚢 Containerization
 Docker images are built for:
 
 Frontend
@@ -161,7 +161,7 @@ Backend
 Worker
 Images are pushed to Amazon ECR and deployed into Amazon EKS.
 
-☸ Kubernetes Features Implemented
+## ☸ Kubernetes Features Implemented
 Workloads
 Deployments
 StatefulSets
@@ -178,7 +178,7 @@ Liveness Probes
 High Availability
 Pod Anti-Affinity
 Pod Disruption Budgets
-🌐 Cilium Networking
+## 🌐 Cilium Networking
 Cilium is deployed as the Kubernetes CNI.
 
 Features:
@@ -188,7 +188,7 @@ Advanced Security
 High Performance
 Network Policy Enforcement
 Deep Network Visibility
-🔍 Hubble Observability
+## 🔍 Hubble Observability
 Hubble is deployed for visualization and troubleshooting of network traffic.
 
 Capabilities:
@@ -204,7 +204,7 @@ Frontend → Backend
 Backend → PostgreSQL
 
 Worker → PostgreSQL
-🔐 Network Policies
+## 🔐 Network Policies
 Implemented using Cilium.
 
 Allowed Traffic:
@@ -222,7 +222,7 @@ Benefits:
 Zero Trust Networking
 Traffic Segmentation
 Reduced Attack Surface
-💾 Persistent Storage
+## 💾 Persistent Storage
 Storage is provided using:
 
 AWS EBS CSI Driver
@@ -235,7 +235,7 @@ Benefits:
 Persistent Data
 Automatic Volume Provisioning
 Stateful Workload Support
-🌍 AWS Load Balancer Controller
+## 🌍 AWS Load Balancer Controller
 Implemented:
 
 AWS Load Balancer Controller
@@ -245,7 +245,7 @@ Benefits:
 Layer 7 Routing
 Native AWS Integration
 External Application Access
-🚀 Ingress Configuration
+## 🚀 Ingress Configuration
 Traffic Flow:
 
 Internet
@@ -260,7 +260,7 @@ Features:
 Path Routing
 Health Checks
 External Access
-📈 Horizontal Pod Autoscaler (HPA)
+## 📈 Horizontal Pod Autoscaler (HPA)
 Configured For:
 
 Frontend
@@ -271,7 +271,7 @@ CPU Utilization
 Load Test Result:
 
 Backend scaled from 2 Pods to 15 Pods automatically.
-📊 Vertical Pod Autoscaler (VPA)
+## 📊 Vertical Pod Autoscaler (VPA)
 Generated Resource Recommendations:
 
 CPU    : 63m
@@ -281,7 +281,7 @@ Benefits:
 
 Better Resource Utilization
 Cost Optimization
-⚡ KEDA
+## ⚡ KEDA
 Implemented for Worker Service.
 
 Trigger:
@@ -292,7 +292,7 @@ Benefits:
 Event Driven Scaling
 Scale to Zero Capability
 Efficient Resource Usage
-📉 Cluster Autoscaler
+## 📉 Cluster Autoscaler
 Capabilities:
 
 Automatic Node Provisioning
@@ -303,7 +303,7 @@ Benefits:
 Reduced Operational Effort
 Improved Reliability
 Cost Optimization
-✅ High Availability Features
+## ✅ High Availability Features
 Pod Anti-Affinity
 Ensures application replicas are distributed across worker nodes.
 
@@ -322,7 +322,7 @@ Benefits:
 
 Safe Maintenance Operations
 Controlled Pod Evictions
-🧪 Challenges Solved
+## 🧪 Challenges Solved
 EKS Connectivity Issues
 Resolved cluster endpoint accessibility issues and restore kubectl access.
 
@@ -351,7 +351,7 @@ Result:
 
 Healthy Targets
 Successful Application Access
-📸 Screenshots
+## 📸 Screenshots
 Add screenshots for:
 
 AWS Architecture Diagram
@@ -372,7 +372,7 @@ KEDA Scaling
 Cluster Autoscaler
 Pod Anti-Affinity Validation
 Pod Disruption Budget Validation
-🚀 Future Enhancements
+## 🚀 Future Enhancements
 ArgoCD (GitOps)
 Istio Service Mesh
 Gateway API
@@ -386,7 +386,7 @@ External Secrets Operator
 AWS WAF
 Falco
 Trivy
-🏆 Key Achievements
+## 🏆 Key Achievements
 ✅ Infrastructure as Code using Terraform
 
 ✅ Production AWS EKS Platform
@@ -419,7 +419,7 @@ Trivy
 
 ✅ Real Production Troubleshooting Experience
 
-👤 Author
+## 👤 Author
 Nalini Selvaraj
 
 Senior Consultant | DevOps Engineer | Cloud & Kubernetes Enthusiast
@@ -440,4 +440,4 @@ Security
 Autoscaling
 Observability
 Production Troubleshooting
-⭐ If you found this project useful, please give the repository a Star.
+## ⭐ If you found this project useful, please give the repository a Star.
